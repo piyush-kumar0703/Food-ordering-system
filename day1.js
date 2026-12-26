@@ -18,11 +18,4 @@ const resturantName = "THE ROYAL FOOD PALACE ";
     console.log("Total Bill:", price * quantity);
 
 
-    const resturantName = "ROYAL KITCHEN";
-    let foodItem = "Burger";
-    let price =120;
-    let quantity =3;
-
-    console.log("Total Bill :", price * quantity);
-    console.log(resturantName);
-    console.log(foodItem);
+    

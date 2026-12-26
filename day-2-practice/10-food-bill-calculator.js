@@ -1,0 +1,10 @@
+const foodName= "Pizza";
+let price="200";
+let quantity=3;
+let discount=100;
+let total=Number(price)*quantity;
+let finalAmount=total-discount;
+console.log("Food Name:",foodName);
+console.log("Total Amount:",total);
+console.log("Final Amount:",finalAmount);
+console.log("Is Expensive:",finalAmount>500);
